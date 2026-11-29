@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29T06:58-07:00",
+  "checked": "2026-11-29T07:48-07:00",
   "mode": "morning",
   "demo": false,
   "min_new_snow_in": 6,
@@ -8,7 +8,7 @@
       "name": "Arapahoe Basin",
       "region": "Colorado \u00b7 I-70",
       "verdict": "POWDER",
-      "new_snow_in": 10.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
       "forecast_in": 0.0,
       "drive": {
@@ -17,37 +17,37 @@
         "ratio": 1.8,
         "delay_min": 56,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 108,
+        "minutes": 94,
         "free_flow_minutes": 70,
-        "ratio": 1.55,
-        "delay_min": 38,
+        "ratio": 1.35,
+        "delay_min": 24,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
-        "10.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 126 min (+56)"
       ],
       "readings": [
         {
           "source": "SNOTEL 505:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 10.0,
+          "new_snow_in": 8.0,
           "depth_in": 16.0,
-          "detail": "10.0\" new / 16\" base (SWE suggests ~8.4\")",
+          "detail": "8.0\" new / 16\" base (SWE suggests ~7.2\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 4.5,
+          "new_snow_in": 3.9,
           "depth_in": null,
-          "detail": "4.5\" modeled last 24h",
+          "detail": "3.9\" modeled last 24h",
           "ok": true
         },
         {
@@ -72,7 +72,7 @@
       "name": "Keystone",
       "region": "Colorado \u00b7 I-70",
       "verdict": "POWDER",
-      "new_snow_in": 10.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
       "forecast_in": 0.0,
       "drive": {
@@ -81,37 +81,37 @@
         "ratio": 1.8,
         "delay_min": 61,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 119,
+        "minutes": 104,
         "free_flow_minutes": 77,
-        "ratio": 1.55,
-        "delay_min": 42,
+        "ratio": 1.35,
+        "delay_min": 27,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
-        "10.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 138 min (+61)"
       ],
       "readings": [
         {
           "source": "SNOTEL 505:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 10.0,
+          "new_snow_in": 8.0,
           "depth_in": 16.0,
-          "detail": "10.0\" new / 16\" base (SWE suggests ~8.4\")",
+          "detail": "8.0\" new / 16\" base (SWE suggests ~7.2\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 3.2,
+          "new_snow_in": 2.8,
           "depth_in": null,
-          "detail": "3.2\" modeled last 24h",
+          "detail": "2.8\" modeled last 24h",
           "ok": true
         },
         {
@@ -145,16 +145,16 @@
         "ratio": 1.8,
         "delay_min": 40,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 78,
+        "minutes": 68,
         "free_flow_minutes": 50,
-        "ratio": 1.55,
-        "delay_min": 28,
+        "ratio": 1.35,
+        "delay_min": 18,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
@@ -167,15 +167,15 @@
           "kind": "observed",
           "new_snow_in": 7.0,
           "depth_in": 6.0,
-          "detail": "7.0\" new / 6\" base (SWE suggests ~10.8\")",
+          "detail": "7.0\" new / 6\" base (SWE suggests ~9.6\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 1.5,
+          "new_snow_in": 1.4,
           "depth_in": null,
-          "detail": "1.5\" modeled last 24h",
+          "detail": "1.4\" modeled last 24h",
           "ok": true
         },
         {
@@ -209,16 +209,16 @@
         "ratio": 1.8,
         "delay_min": 57,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 111,
+        "minutes": 96,
         "free_flow_minutes": 71,
-        "ratio": 1.55,
-        "delay_min": 39,
+        "ratio": 1.35,
+        "delay_min": 25,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
@@ -237,9 +237,9 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 4.2,
+          "new_snow_in": 3.3,
           "depth_in": null,
-          "detail": "4.2\" modeled last 24h",
+          "detail": "3.3\" modeled last 24h",
           "ok": true
         },
         {
@@ -273,16 +273,16 @@
         "ratio": 1.8,
         "delay_min": 50,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 96,
+        "minutes": 84,
         "free_flow_minutes": 62,
-        "ratio": 1.55,
-        "delay_min": 34,
+        "ratio": 1.35,
+        "delay_min": 22,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
@@ -294,8 +294,8 @@
           "source": "SNOTEL 335:CO:SNTL",
           "kind": "observed",
           "new_snow_in": 6.0,
-          "depth_in": 9.0,
-          "detail": "6.0\" new / 9\" base (SWE suggests ~4.8\")",
+          "depth_in": 10.0,
+          "detail": "6.0\" new / 10\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {
@@ -337,16 +337,16 @@
         "ratio": 1.8,
         "delay_min": 71,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 137,
+        "minutes": 119,
         "free_flow_minutes": 88,
-        "ratio": 1.55,
-        "delay_min": 49,
+        "ratio": 1.35,
+        "delay_min": 31,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
@@ -365,9 +365,9 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 3.3,
+          "new_snow_in": 3.1,
           "depth_in": null,
-          "detail": "3.3\" modeled last 24h",
+          "detail": "3.1\" modeled last 24h",
           "ok": true
         },
         {
@@ -401,16 +401,16 @@
         "ratio": 1.8,
         "delay_min": 76,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T06:58:37.514304-07:00",
+        "depart": "2026-11-29T07:48:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "better_departure": {
-        "minutes": 147,
+        "minutes": 128,
         "free_flow_minutes": 95,
-        "ratio": 1.55,
-        "delay_min": 52,
+        "ratio": 1.35,
+        "delay_min": 33,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-11-29T09:58:37.514304-07:00",
+        "depart": "2026-11-29T10:18:47.391127-07:00",
         "detail": "i70 pattern model"
       },
       "reasons": [
@@ -437,9 +437,9 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 3.9,
+          "new_snow_in": 3.3,
           "depth_in": null,
-          "detail": "3.9\" modeled last 24h",
+          "detail": "3.3\" modeled last 24h",
           "ok": true
         },
         {
@@ -484,56 +484,9 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.1,
-          "depth_in": null,
-          "detail": "0.1\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
           "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Vail",
-      "region": "Colorado \u00b7 I-70",
-      "verdict": "NO",
-      "new_snow_in": 3.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "3.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 842:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 3.0,
-          "depth_in": 8.0,
-          "detail": "3.0\" new / 8\" base (SWE suggests ~3.6\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 3.6,
-          "depth_in": null,
-          "detail": "3.6\" modeled last 24h",
+          "detail": "0.0\" modeled last 24h",
           "ok": true
         },
         {
@@ -682,7 +635,7 @@
           "kind": "observed",
           "new_snow_in": 2.0,
           "depth_in": 9.0,
-          "detail": "2.0\" new / 9\" base (SWE suggests ~3.6\")",
+          "detail": "2.0\" new / 9\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
@@ -696,9 +649,56 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.1,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.1\" modeled last 24h",
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Vail",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 2.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.0,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "2.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 842:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 2.0,
+          "depth_in": 8.0,
+          "detail": "2.0\" new / 8\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 2.7,
+          "depth_in": null,
+          "detail": "2.7\" modeled last 24h",
           "ok": true
         },
         {
@@ -737,15 +737,15 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 20.0,
-          "detail": "1.0\" new / 20\" base (SWE suggests ~3.6\")",
+          "detail": "1.0\" new / 20\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.3,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "0.3\" modeled last 24h",
+          "detail": "0.1\" modeled last 24h",
           "ok": true
         },
         {
@@ -784,15 +784,15 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 20.0,
-          "detail": "1.0\" new / 20\" base (SWE suggests ~3.6\")",
+          "detail": "1.0\" new / 20\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.6,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.6\" modeled last 24h",
+          "detail": "0.0\" modeled last 24h",
           "ok": true
         },
         {
@@ -831,7 +831,7 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 5.0,
-          "detail": "1.0\" new / 5\" base (SWE suggests ~0.0\")",
+          "detail": "1.0\" new / 5\" base (SWE suggests ~1.2\")",
           "ok": true
         },
         {
@@ -877,8 +877,8 @@
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 1.0,
-          "depth_in": 11.0,
-          "detail": "1.0\" new / 11\" base (SWE suggests ~1.2\")",
+          "depth_in": 10.0,
+          "detail": "1.0\" new / 10\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -924,8 +924,8 @@
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 1.0,
-          "depth_in": 11.0,
-          "detail": "1.0\" new / 11\" base (SWE suggests ~1.2\")",
+          "depth_in": 10.0,
+          "detail": "1.0\" new / 10\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -971,8 +971,8 @@
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 1.0,
-          "depth_in": 11.0,
-          "detail": "1.0\" new / 11\" base (SWE suggests ~1.2\")",
+          "depth_in": 10.0,
+          "detail": "1.0\" new / 10\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -1019,7 +1019,7 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 14.0,
-          "detail": "1.0\" new / 14\" base (SWE suggests ~2.4\")",
+          "detail": "1.0\" new / 14\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {

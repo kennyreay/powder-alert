@@ -1,8 +1,4 @@
 {
-  "2026-11-22": {
-    "Arapahoe Basin": "GO_NOW",
-    "Keystone": "GO_NOW"
-  },
   "2026-11-27-evening": {
     "Loveland": "HEADS_UP",
     "Arapahoe Basin": "HEADS_UP"
@@ -11,5 +7,14 @@
     "Arapahoe Basin": "POWDER",
     "Keystone": "POWDER",
     "Loveland": "POWDER"
+  },
+  "2026-11-29": {
+    "Arapahoe Basin": "GO_NOW",
+    "Keystone": "GO_NOW",
+    "Loveland": "GO_NOW",
+    "Eldora": "GO_NOW",
+    "Winter Park": "GO_NOW",
+    "Breckenridge": "GO_NOW",
+    "Copper Mountain": "GO_NOW"
   }
 }

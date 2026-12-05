@@ -1,13 +1,4 @@
 {
-  "2026-11-27-evening": {
-    "Loveland": "HEADS_UP",
-    "Arapahoe Basin": "HEADS_UP"
-  },
-  "2026-11-28": {
-    "Arapahoe Basin": "POWDER",
-    "Keystone": "POWDER",
-    "Loveland": "POWDER"
-  },
   "2026-11-29": {
     "Arapahoe Basin": "GO_NOW",
     "Keystone": "GO_NOW",
@@ -19,5 +10,18 @@
   },
   "2026-12-03": {
     "Winter Park": "GO_NOW"
+  },
+  "2026-12-05": {
+    "Snowbird": "GO_NOW",
+    "Alta": "GO_NOW",
+    "Brighton": "GO_NOW",
+    "Solitude": "GO_NOW",
+    "Park City Mountain": "GO_NOW",
+    "Deer Valley": "GO_NOW",
+    "Sundance": "GO_NOW",
+    "Snowbasin": "GO_NOW",
+    "Nordic Valley": "GO_NOW",
+    "Powder Mountain": "GO_NOW",
+    "Woodward Park City": "GO_NOW"
   }
 }

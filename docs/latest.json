@@ -1,189 +1,45 @@
 {
-  "checked": "2026-12-05T07:00-07:00",
+  "checked": "2026-12-05T07:50-07:00",
   "mode": "morning",
   "demo": false,
   "min_new_snow_in": 6,
   "resorts": [
     {
-      "name": "Snowbird",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "POWDER",
-      "new_snow_in": 9.5,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 3.4,
-      "drive": {
-        "minutes": 77,
-        "free_flow_minutes": 37,
-        "ratio": 2.1,
-        "delay_min": 40,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "better_departure": {
-        "minutes": 62,
-        "free_flow_minutes": 37,
-        "ratio": 1.7,
-        "delay_min": 26,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "reasons": [
-        "9.5\" new per SNOTEL measured",
-        "traffic heavy: 77 min (+40)"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 766:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 10.0,
-          "depth_in": 32.0,
-          "detail": "10.0\" new / 32\" base (SWE suggests ~10.8\")",
-          "ok": true
-        },
-        {
-          "source": "SNOTEL 1308:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 9.0,
-          "depth_in": 30.0,
-          "detail": "9.0\" new / 30\" base (SWE suggests ~10.8\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 3.3,
-          "depth_in": null,
-          "detail": "3.3\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 1.7,
-          "depth_in": null,
-          "detail": "1.7\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 5.1,
-          "depth_in": null,
-          "detail": "5.1\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Alta",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "POWDER",
-      "new_snow_in": 9.5,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 3.2,
-      "drive": {
-        "minutes": 78,
-        "free_flow_minutes": 37,
-        "ratio": 2.1,
-        "delay_min": 41,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "better_departure": {
-        "minutes": 64,
-        "free_flow_minutes": 37,
-        "ratio": 1.7,
-        "delay_min": 26,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "reasons": [
-        "9.5\" new per SNOTEL measured",
-        "traffic heavy: 78 min (+41)"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 1308:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 9.0,
-          "depth_in": 30.0,
-          "detail": "9.0\" new / 30\" base (SWE suggests ~10.8\")",
-          "ok": true
-        },
-        {
-          "source": "SNOTEL 766:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 10.0,
-          "depth_in": 32.0,
-          "detail": "10.0\" new / 32\" base (SWE suggests ~10.8\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 3.7,
-          "depth_in": null,
-          "detail": "3.7\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 1.4,
-          "depth_in": null,
-          "detail": "1.4\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 4.9,
-          "depth_in": null,
-          "detail": "4.9\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
       "name": "Sundance",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 9.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.4,
+      "forecast_in": 1.3,
       "drive": {
         "minutes": 132,
         "free_flow_minutes": 63,
         "ratio": 2.1,
         "delay_min": 69,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 107,
+        "minutes": 82,
         "free_flow_minutes": 63,
-        "ratio": 1.7,
-        "delay_min": 44,
+        "ratio": 1.3,
+        "delay_min": 19,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "9.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 132 min (+69)"
       ],
       "readings": [
         {
           "source": "SNOTEL 820:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 9.0,
+          "new_snow_in": 8.0,
           "depth_in": 25.0,
-          "detail": "9.0\" new / 25\" base (SWE suggests ~9.6\")",
+          "detail": "8.0\" new / 25\" base (SWE suggests ~9.6\")",
           "ok": true
         },
         {
@@ -205,9 +61,9 @@
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 2.5,
+          "new_snow_in": 2.4,
           "depth_in": null,
-          "detail": "2.5\" next 24h",
+          "detail": "2.4\" next 24h",
           "ok": true
         }
       ]
@@ -216,38 +72,38 @@
       "name": "Snowbasin",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 9.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.4,
+      "forecast_in": 1.6,
       "drive": {
         "minutes": 139,
         "free_flow_minutes": 66,
         "ratio": 2.1,
         "delay_min": 73,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 112,
+        "minutes": 86,
         "free_flow_minutes": 66,
-        "ratio": 1.7,
-        "delay_min": 46,
+        "ratio": 1.3,
+        "delay_min": 20,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "9.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 139 min (+73)"
       ],
       "readings": [
         {
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 9.0,
+          "new_snow_in": 8.0,
           "depth_in": 21.0,
-          "detail": "9.0\" new / 21\" base (SWE suggests ~19.2\")",
+          "detail": "8.0\" new / 21\" base (SWE suggests ~18.0\")",
           "ok": true
         },
         {
@@ -261,17 +117,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.5,
+          "new_snow_in": 2.0,
           "depth_in": null,
-          "detail": "1.5\" next 24h",
+          "detail": "2.0\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.4,
+          "new_snow_in": 1.3,
           "depth_in": null,
-          "detail": "1.4\" next 24h",
+          "detail": "1.3\" next 24h",
           "ok": true
         }
       ]
@@ -280,7 +136,7 @@
       "name": "Nordic Valley",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 9.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
       "forecast_in": 1.0,
       "drive": {
@@ -289,53 +145,53 @@
         "ratio": 2.1,
         "delay_min": 88,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 136,
+        "minutes": 104,
         "free_flow_minutes": 80,
-        "ratio": 1.7,
-        "delay_min": 56,
+        "ratio": 1.3,
+        "delay_min": 24,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "9.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 167 min (+88)"
       ],
       "readings": [
         {
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 9.0,
+          "new_snow_in": 8.0,
           "depth_in": 21.0,
-          "detail": "9.0\" new / 21\" base (SWE suggests ~19.2\")",
+          "detail": "8.0\" new / 21\" base (SWE suggests ~18.0\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 6.3,
+          "new_snow_in": 6.5,
           "depth_in": null,
-          "detail": "6.3\" modeled last 24h",
+          "detail": "6.5\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.8,
+          "new_snow_in": 1.0,
           "depth_in": null,
-          "detail": "0.8\" next 24h",
+          "detail": "1.0\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.1,
+          "new_snow_in": 1.0,
           "depth_in": null,
-          "detail": "1.1\" next 24h",
+          "detail": "1.0\" next 24h",
           "ok": true
         }
       ]
@@ -344,38 +200,38 @@
       "name": "Powder Mountain",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 9.0,
+      "new_snow_in": 8.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.9,
+      "forecast_in": 2.3,
       "drive": {
         "minutes": 190,
         "free_flow_minutes": 91,
         "ratio": 2.1,
         "delay_min": 100,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 154,
+        "minutes": 118,
         "free_flow_minutes": 91,
-        "ratio": 1.7,
-        "delay_min": 63,
+        "ratio": 1.3,
+        "delay_min": 27,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "9.0\" new per SNOTEL measured",
+        "8.0\" new per SNOTEL measured",
         "traffic heavy: 190 min (+100)"
       ],
       "readings": [
         {
           "source": "SNOTEL 332:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 9.0,
+          "new_snow_in": 8.0,
           "depth_in": 21.0,
-          "detail": "9.0\" new / 21\" base (SWE suggests ~19.2\")",
+          "detail": "8.0\" new / 21\" base (SWE suggests ~18.0\")",
           "ok": true
         },
         {
@@ -389,81 +245,161 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 2.1,
+          "new_snow_in": 3.2,
           "depth_in": null,
-          "detail": "2.1\" next 24h",
+          "detail": "3.2\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.6,
+          "new_snow_in": 1.4,
           "depth_in": null,
-          "detail": "1.6\" next 24h",
+          "detail": "1.4\" next 24h",
           "ok": true
         }
       ]
     },
     {
-      "name": "Brighton",
+      "name": "Snowbird",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 8.0,
+      "new_snow_in": 7.5,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 2.2,
+      "forecast_in": 3.8,
       "drive": {
-        "minutes": 87,
-        "free_flow_minutes": 41,
+        "minutes": 77,
+        "free_flow_minutes": 37,
         "ratio": 2.1,
-        "delay_min": 45,
+        "delay_min": 40,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 70,
-        "free_flow_minutes": 41,
-        "ratio": 1.7,
-        "delay_min": 29,
+        "minutes": 48,
+        "free_flow_minutes": 37,
+        "ratio": 1.3,
+        "delay_min": 11,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "8.0\" new per SNOTEL measured",
-        "traffic heavy: 87 min (+45)"
+        "7.5\" new per SNOTEL measured",
+        "traffic heavy: 77 min (+40)"
       ],
       "readings": [
         {
-          "source": "SNOTEL 366:UT:SNTL",
+          "source": "SNOTEL 766:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 8.0,
-          "depth_in": 25.0,
-          "detail": "8.0\" new / 25\" base (SWE suggests ~9.6\")",
+          "depth_in": 33.0,
+          "detail": "8.0\" new / 33\" base (SWE suggests ~9.6\")",
+          "ok": true
+        },
+        {
+          "source": "SNOTEL 1308:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 7.0,
+          "depth_in": 30.0,
+          "detail": "7.0\" new / 30\" base (SWE suggests ~8.4\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 3.8,
+          "new_snow_in": 3.3,
           "depth_in": null,
-          "detail": "3.8\" modeled last 24h",
+          "detail": "3.3\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.9,
+          "new_snow_in": 2.6,
           "depth_in": null,
-          "detail": "0.9\" next 24h",
+          "detail": "2.6\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 3.6,
+          "new_snow_in": 5.0,
           "depth_in": null,
-          "detail": "3.6\" next 24h",
+          "detail": "5.0\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Alta",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "POWDER",
+      "new_snow_in": 7.5,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 3.5,
+      "drive": {
+        "minutes": 78,
+        "free_flow_minutes": 37,
+        "ratio": 2.1,
+        "delay_min": 41,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "better_departure": {
+        "minutes": 49,
+        "free_flow_minutes": 37,
+        "ratio": 1.3,
+        "delay_min": 11,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "reasons": [
+        "7.5\" new per SNOTEL measured",
+        "traffic heavy: 78 min (+41)"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 1308:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 7.0,
+          "depth_in": 30.0,
+          "detail": "7.0\" new / 30\" base (SWE suggests ~8.4\")",
+          "ok": true
+        },
+        {
+          "source": "SNOTEL 766:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 8.0,
+          "depth_in": 33.0,
+          "detail": "8.0\" new / 33\" base (SWE suggests ~9.6\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 3.7,
+          "depth_in": null,
+          "detail": "3.7\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 2.2,
+          "depth_in": null,
+          "detail": "2.2\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 4.8,
+          "depth_in": null,
+          "detail": "4.8\" next 24h",
           "ok": true
         }
       ]
@@ -472,29 +408,29 @@
       "name": "Solitude",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
-      "new_snow_in": 7.5,
+      "new_snow_in": 7.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 2.4,
+      "forecast_in": 2.7,
       "drive": {
         "minutes": 81,
         "free_flow_minutes": 39,
         "ratio": 2.1,
         "delay_min": 43,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 66,
+        "minutes": 50,
         "free_flow_minutes": 39,
-        "ratio": 1.7,
-        "delay_min": 27,
+        "ratio": 1.3,
+        "delay_min": 12,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
-        "7.5\" new per SNOTEL measured",
+        "7.0\" new per SNOTEL measured",
         "traffic heavy: 81 min (+43)"
       ],
       "readings": [
@@ -509,9 +445,9 @@
         {
           "source": "SNOTEL 366:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 8.0,
+          "new_snow_in": 7.0,
           "depth_in": 25.0,
-          "detail": "8.0\" new / 25\" base (SWE suggests ~9.6\")",
+          "detail": "7.0\" new / 25\" base (SWE suggests ~7.2\")",
           "ok": true
         },
         {
@@ -525,9 +461,9 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.0,
+          "new_snow_in": 1.6,
           "depth_in": null,
-          "detail": "1.0\" next 24h",
+          "detail": "1.6\" next 24h",
           "ok": true
         },
         {
@@ -541,129 +477,65 @@
       ]
     },
     {
-      "name": "Park City Mountain",
+      "name": "Brighton",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "POWDER",
       "new_snow_in": 7.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.9,
+      "forecast_in": 2.6,
       "drive": {
-        "minutes": 95,
-        "free_flow_minutes": 45,
+        "minutes": 87,
+        "free_flow_minutes": 41,
         "ratio": 2.1,
-        "delay_min": 50,
+        "delay_min": 45,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 77,
-        "free_flow_minutes": 45,
-        "ratio": 1.7,
-        "delay_min": 32,
+        "minutes": 54,
+        "free_flow_minutes": 41,
+        "ratio": 1.3,
+        "delay_min": 12,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
         "7.0\" new per SNOTEL measured",
-        "traffic heavy: 95 min (+50)"
+        "traffic heavy: 87 min (+45)"
       ],
       "readings": [
         {
-          "source": "SNOTEL 814:UT:SNTL",
+          "source": "SNOTEL 366:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 7.0,
-          "depth_in": 29.0,
-          "detail": "7.0\" new / 29\" base (SWE suggests ~8.4\")",
+          "depth_in": 25.0,
+          "detail": "7.0\" new / 25\" base (SWE suggests ~7.2\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 6.5,
+          "new_snow_in": 3.7,
           "depth_in": null,
-          "detail": "6.5\" modeled last 24h",
+          "detail": "3.7\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.3,
+          "new_snow_in": 1.7,
           "depth_in": null,
-          "detail": "0.3\" next 24h",
+          "detail": "1.7\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.5,
+          "new_snow_in": 3.6,
           "depth_in": null,
-          "detail": "1.5\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Deer Valley",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "POWDER",
-      "new_snow_in": 7.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.0,
-      "drive": {
-        "minutes": 102,
-        "free_flow_minutes": 49,
-        "ratio": 2.1,
-        "delay_min": 54,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "better_departure": {
-        "minutes": 83,
-        "free_flow_minutes": 49,
-        "ratio": 1.7,
-        "delay_min": 34,
-        "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
-        "detail": "wasatch pattern model"
-      },
-      "reasons": [
-        "7.0\" new per SNOTEL measured",
-        "traffic heavy: 102 min (+54)"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 814:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 7.0,
-          "depth_in": 29.0,
-          "detail": "7.0\" new / 29\" base (SWE suggests ~8.4\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 6.6,
-          "depth_in": null,
-          "detail": "6.6\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.3,
-          "depth_in": null,
-          "detail": "0.3\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 1.6,
-          "depth_in": null,
-          "detail": "1.6\" next 24h",
+          "detail": "3.6\" next 24h",
           "ok": true
         }
       ]
@@ -674,23 +546,23 @@
       "verdict": "POWDER",
       "new_snow_in": 6.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.6,
+      "forecast_in": 1.9,
       "drive": {
         "minutes": 72,
         "free_flow_minutes": 35,
         "ratio": 2.1,
         "delay_min": 38,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T07:00:00.101335-07:00",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "better_departure": {
-        "minutes": 59,
+        "minutes": 45,
         "free_flow_minutes": 35,
-        "ratio": 1.7,
-        "delay_min": 24,
+        "ratio": 1.3,
+        "delay_min": 10,
         "source": "estimate (no live traffic key)",
-        "depart": "2026-12-05T10:00:00.101335-07:00",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
         "detail": "wasatch pattern model"
       },
       "reasons": [
@@ -717,9 +589,9 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.9,
+          "new_snow_in": 1.6,
           "depth_in": null,
-          "detail": "0.9\" next 24h",
+          "detail": "1.6\" next 24h",
           "ok": true
         },
         {
@@ -733,16 +605,144 @@
       ]
     },
     {
+      "name": "Park City Mountain",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "POWDER",
+      "new_snow_in": 6.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 1.1,
+      "drive": {
+        "minutes": 95,
+        "free_flow_minutes": 45,
+        "ratio": 2.1,
+        "delay_min": 50,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "better_departure": {
+        "minutes": 59,
+        "free_flow_minutes": 45,
+        "ratio": 1.3,
+        "delay_min": 14,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "reasons": [
+        "6.0\" new per SNOTEL measured",
+        "traffic heavy: 95 min (+50)"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 814:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 6.0,
+          "depth_in": 29.0,
+          "detail": "6.0\" new / 29\" base (SWE suggests ~6.0\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 6.5,
+          "depth_in": null,
+          "detail": "6.5\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.7,
+          "depth_in": null,
+          "detail": "0.7\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 1.5,
+          "depth_in": null,
+          "detail": "1.5\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Deer Valley",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "POWDER",
+      "new_snow_in": 6.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 1.2,
+      "drive": {
+        "minutes": 102,
+        "free_flow_minutes": 49,
+        "ratio": 2.1,
+        "delay_min": 54,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T07:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "better_departure": {
+        "minutes": 63,
+        "free_flow_minutes": 49,
+        "ratio": 1.3,
+        "delay_min": 15,
+        "source": "estimate (no live traffic key)",
+        "depart": "2026-12-05T10:50:49.672950-07:00",
+        "detail": "wasatch pattern model"
+      },
+      "reasons": [
+        "6.0\" new per SNOTEL measured",
+        "traffic heavy: 102 min (+54)"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 814:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 6.0,
+          "depth_in": 29.0,
+          "detail": "6.0\" new / 29\" base (SWE suggests ~6.0\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 6.6,
+          "depth_in": null,
+          "detail": "6.6\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.8,
+          "depth_in": null,
+          "detail": "0.8\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 1.6,
+          "depth_in": null,
+          "detail": "1.6\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
       "name": "Copper Mountain",
       "region": "Colorado \u00b7 I-70",
       "verdict": "NO",
-      "new_snow_in": 2.5,
+      "new_snow_in": 3.0,
       "new_snow_basis": "SNOTEL measured",
       "forecast_in": 0.9,
       "drive": null,
       "better_departure": null,
       "reasons": [
-        "2.5\" new (< 6\") per SNOTEL measured"
+        "3.0\" new (< 6\") per SNOTEL measured"
       ],
       "readings": [
         {
@@ -756,9 +756,9 @@
         {
           "source": "SNOTEL 485:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 2.0,
-          "depth_in": 16.0,
-          "detail": "2.0\" new / 16\" base (SWE suggests ~2.4\")",
+          "new_snow_in": 3.0,
+          "depth_in": 17.0,
+          "detail": "3.0\" new / 17\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
@@ -780,9 +780,9 @@
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.7,
+          "new_snow_in": 1.6,
           "depth_in": null,
-          "detail": "1.7\" next 24h",
+          "detail": "1.6\" next 24h",
           "ok": true
         }
       ]
@@ -793,7 +793,7 @@
       "verdict": "NO",
       "new_snow_in": 2.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.4,
+      "forecast_in": 1.3,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -819,6 +819,147 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
+          "new_snow_in": 0.3,
+          "depth_in": null,
+          "detail": "0.3\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 2.4,
+          "depth_in": null,
+          "detail": "2.4\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Arapahoe Basin",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 2.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 1.2,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "2.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 505:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 2.0,
+          "depth_in": 14.0,
+          "detail": "2.0\" new / 14\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.3,
+          "depth_in": null,
+          "detail": "0.3\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 2.2,
+          "depth_in": null,
+          "detail": "2.2\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Keystone",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 2.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 1.0,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "2.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 505:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 2.0,
+          "depth_in": 14.0,
+          "detail": "2.0\" new / 14\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.1,
+          "depth_in": null,
+          "detail": "0.1\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.1,
+          "depth_in": null,
+          "detail": "0.1\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 1.9,
+          "depth_in": null,
+          "detail": "1.9\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Breckenridge",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 2.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.9,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "2.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 531:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 2.0,
+          "depth_in": 18.0,
+          "detail": "2.0\" new / 18\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
           "new_snow_in": 0.2,
           "depth_in": null,
           "detail": "0.2\" next 24h",
@@ -827,9 +968,9 @@
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 2.6,
+          "new_snow_in": 1.6,
           "depth_in": null,
-          "detail": "2.6\" next 24h",
+          "detail": "1.6\" next 24h",
           "ok": true
         }
       ]
@@ -840,7 +981,7 @@
       "verdict": "NO",
       "new_snow_in": 2.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.4,
+      "forecast_in": 1.3,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -874,150 +1015,9 @@
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 2.8,
+          "new_snow_in": 2.6,
           "depth_in": null,
-          "detail": "2.8\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Breckenridge",
-      "region": "Colorado \u00b7 I-70",
-      "verdict": "NO",
-      "new_snow_in": 1.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "1.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 531:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 1.0,
-          "depth_in": 17.0,
-          "detail": "1.0\" new / 17\" base (SWE suggests ~2.4\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.3,
-          "depth_in": null,
-          "detail": "0.3\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 1.7,
-          "depth_in": null,
-          "detail": "1.7\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Arapahoe Basin",
-      "region": "Colorado \u00b7 I-70",
-      "verdict": "NO",
-      "new_snow_in": 0.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.3,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 505:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 12.0,
-          "detail": "0.0\" new / 12\" base (SWE suggests ~1.2\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.3,
-          "depth_in": null,
-          "detail": "0.3\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 2.4,
-          "depth_in": null,
-          "detail": "2.4\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Keystone",
-      "region": "Colorado \u00b7 I-70",
-      "verdict": "NO",
-      "new_snow_in": 0.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.1,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 505:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 12.0,
-          "detail": "0.0\" new / 12\" base (SWE suggests ~1.2\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.1,
-          "depth_in": null,
-          "detail": "0.1\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.1,
-          "depth_in": null,
-          "detail": "0.1\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 2.1,
-          "depth_in": null,
-          "detail": "2.1\" next 24h",
+          "detail": "2.6\" next 24h",
           "ok": true
         }
       ]
@@ -1026,21 +1026,21 @@
       "name": "Winter Park",
       "region": "Colorado \u00b7 I-70",
       "verdict": "NO",
-      "new_snow_in": 0.0,
+      "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 2.4,
+      "forecast_in": 2.5,
       "drive": null,
       "better_departure": null,
       "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
+        "1.0\" new (< 6\") per SNOTEL measured"
       ],
       "readings": [
         {
           "source": "SNOTEL 335:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 12.0,
-          "detail": "0.0\" new / 12\" base (SWE suggests ~1.2\")",
+          "new_snow_in": 1.0,
+          "depth_in": 13.0,
+          "detail": "1.0\" new / 13\" base (SWE suggests ~1.2\")",
           "ok": true
         },
         {
@@ -1054,9 +1054,9 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.7,
+          "new_snow_in": 1.0,
           "depth_in": null,
-          "detail": "0.7\" next 24h",
+          "detail": "1.0\" next 24h",
           "ok": true
         },
         {

@@ -1,13 +1,4 @@
 {
-  "2026-11-29": {
-    "Arapahoe Basin": "GO_NOW",
-    "Keystone": "GO_NOW",
-    "Loveland": "GO_NOW",
-    "Eldora": "GO_NOW",
-    "Winter Park": "GO_NOW",
-    "Breckenridge": "GO_NOW",
-    "Copper Mountain": "GO_NOW"
-  },
   "2026-12-03": {
     "Winter Park": "GO_NOW"
   },
@@ -23,5 +14,9 @@
     "Nordic Valley": "GO_NOW",
     "Powder Mountain": "GO_NOW",
     "Woodward Park City": "GO_NOW"
+  },
+  "2026-12-06": {
+    "Snowbird": "POWDER",
+    "Alta": "POWDER"
   }
 }

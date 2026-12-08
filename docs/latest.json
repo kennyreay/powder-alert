@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T04:55-07:00",
+  "checked": "2026-12-08T06:07-07:00",
   "mode": "morning",
   "demo": false,
   "min_new_snow_in": 6,
@@ -151,7 +151,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
+      "forecast_in": 0.1,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -164,6 +164,108 @@
           "new_snow_in": 1.0,
           "depth_in": 6.0,
           "detail": "1.0\" new / 6\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.1,
+          "depth_in": null,
+          "detail": "0.1\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Brighton",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "NO",
+      "new_snow_in": 1.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.0,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "1.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 366:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 23.0,
+          "detail": "1.0\" new / 23\" base (SWE suggests ~0.0\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Solitude",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "NO",
+      "new_snow_in": 1.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.0,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "1.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 628:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 17.0,
+          "detail": "1.0\" new / 17\" base (SWE suggests ~0.0\")",
+          "ok": true
+        },
+        {
+          "source": "SNOTEL 366:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 23.0,
+          "detail": "1.0\" new / 23\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -381,61 +483,6 @@
       ]
     },
     {
-      "name": "Solitude",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "NO",
-      "new_snow_in": 0.8,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.8\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 628:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 1.0,
-          "depth_in": 17.0,
-          "detail": "1.0\" new / 17\" base (SWE suggests ~0.0\")",
-          "ok": true
-        },
-        {
-          "source": "SNOTEL 366:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.5,
-          "depth_in": 23.0,
-          "detail": "0.5\" new / 23\" base (SWE suggests ~0.0\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
       "name": "Alta",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "NO",
@@ -460,8 +507,8 @@
           "source": "SNOTEL 766:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 0.0,
-          "depth_in": 34.0,
-          "detail": "0.0\" new / 34\" base (SWE suggests ~0.0\")",
+          "depth_in": 33.0,
+          "detail": "0.0\" new / 33\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -507,8 +554,8 @@
           "source": "SNOTEL 766:UT:SNTL",
           "kind": "observed",
           "new_snow_in": 0.0,
-          "depth_in": 34.0,
-          "detail": "0.0\" new / 34\" base (SWE suggests ~0.0\")",
+          "depth_in": 33.0,
+          "detail": "0.0\" new / 33\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -517,53 +564,6 @@
           "new_snow_in": 1.0,
           "depth_in": 32.0,
           "detail": "1.0\" new / 32\" base (SWE suggests ~0.0\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Brighton",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "NO",
-      "new_snow_in": 0.5,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.5\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 366:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.5,
-          "depth_in": 23.0,
-          "detail": "0.5\" new / 23\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -610,7 +610,7 @@
           "kind": "observed",
           "new_snow_in": 0.0,
           "depth_in": 14.0,
-          "detail": "0.0\" new / 14\" base (SWE suggests ~1.2\")",
+          "detail": "0.0\" new / 14\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {
@@ -657,7 +657,7 @@
           "kind": "observed",
           "new_snow_in": 0.0,
           "depth_in": 14.0,
-          "detail": "0.0\" new / 14\" base (SWE suggests ~1.2\")",
+          "detail": "0.0\" new / 14\" base (SWE suggests ~0.0\")",
           "ok": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T08:08-07:00",
+  "checked": "2026-12-09T09:59-07:00",
   "mode": "morning",
   "demo": false,
   "min_new_snow_in": 6,
@@ -10,7 +10,7 @@
       "verdict": "NO",
       "new_snow_in": 5.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.7,
+      "forecast_in": 0.3,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -36,17 +36,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.5,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "0.5\" next 24h",
+          "detail": "0.1\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.9,
+          "new_snow_in": 0.6,
           "depth_in": null,
-          "detail": "0.9\" next 24h",
+          "detail": "0.6\" next 24h",
           "ok": true
         }
       ]
@@ -55,21 +55,21 @@
       "name": "Loveland",
       "region": "Colorado \u00b7 I-70",
       "verdict": "NO",
-      "new_snow_in": 1.0,
+      "new_snow_in": 3.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.5,
+      "forecast_in": 0.8,
       "drive": null,
       "better_departure": null,
       "reasons": [
-        "1.0\" new (< 6\") per SNOTEL measured"
+        "3.0\" new (< 6\") per SNOTEL measured"
       ],
       "readings": [
         {
           "source": "SNOTEL 602:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 1.0,
-          "depth_in": 13.0,
-          "detail": "1.0\" new / 13\" base (SWE suggests ~2.4\")",
+          "new_snow_in": 3.0,
+          "depth_in": 15.0,
+          "detail": "3.0\" new / 15\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
@@ -83,17 +83,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.1,
+          "new_snow_in": 0.3,
           "depth_in": null,
-          "detail": "1.1\" next 24h",
+          "detail": "0.3\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.9,
+          "new_snow_in": 1.4,
           "depth_in": null,
-          "detail": "1.9\" next 24h",
+          "detail": "1.4\" next 24h",
           "ok": true
         }
       ]
@@ -104,7 +104,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.5,
+      "forecast_in": 0.7,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -116,7 +116,7 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 14.0,
-          "detail": "1.0\" new / 14\" base (SWE suggests ~2.4\")",
+          "detail": "1.0\" new / 14\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {
@@ -130,17 +130,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.1,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "1.1\" next 24h",
+          "detail": "0.1\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 1.8,
+          "new_snow_in": 1.2,
           "depth_in": null,
-          "detail": "1.8\" next 24h",
+          "detail": "1.2\" next 24h",
           "ok": true
         }
       ]
@@ -151,7 +151,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.4,
+      "forecast_in": 0.2,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -163,7 +163,7 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 14.0,
-          "detail": "1.0\" new / 14\" base (SWE suggests ~2.4\")",
+          "detail": "1.0\" new / 14\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {
@@ -177,17 +177,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.2,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.2\" next 24h",
+          "detail": "0.0\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.7,
+          "new_snow_in": 0.5,
           "depth_in": null,
-          "detail": "0.7\" next 24h",
+          "detail": "0.5\" next 24h",
           "ok": true
         }
       ]
@@ -198,7 +198,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.9,
+      "forecast_in": 0.8,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -216,9 +216,9 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.2,
+          "new_snow_in": 0.3,
           "depth_in": null,
-          "detail": "0.2\" modeled last 24h",
+          "detail": "0.3\" modeled last 24h",
           "ok": true
         },
         {
@@ -232,9 +232,111 @@
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.7,
+          "new_snow_in": 0.5,
           "depth_in": null,
-          "detail": "0.7\" next 24h",
+          "detail": "0.5\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Copper Mountain",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 1.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 1.1,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "1.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 415:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 10.0,
+          "detail": "1.0\" new / 10\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "SNOTEL 485:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 17.0,
+          "detail": "1.0\" new / 17\" base (SWE suggests ~1.2\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.3,
+          "depth_in": null,
+          "detail": "0.3\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 1.5,
+          "depth_in": null,
+          "detail": "1.5\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.6,
+          "depth_in": null,
+          "detail": "0.6\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Vail",
+      "region": "Colorado \u00b7 I-70",
+      "verdict": "NO",
+      "new_snow_in": 1.0,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.1,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "1.0\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 842:CO:SNTL",
+          "kind": "observed",
+          "new_snow_in": 1.0,
+          "depth_in": 11.0,
+          "detail": "1.0\" new / 11\" base (SWE suggests ~2.4\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.3,
+          "depth_in": null,
+          "detail": "0.3\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.3,
+          "depth_in": null,
+          "detail": "0.3\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
           "ok": true
         }
       ]
@@ -245,7 +347,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.9,
+      "forecast_in": 0.5,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -256,32 +358,32 @@
           "source": "SNOTEL 564:CO:SNTL",
           "kind": "observed",
           "new_snow_in": 1.0,
-          "depth_in": 6.0,
-          "detail": "1.0\" new / 6\" base (SWE suggests ~1.2\")",
+          "depth_in": 7.0,
+          "detail": "1.0\" new / 7\" base (SWE suggests ~1.2\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.1,
+          "new_snow_in": 0.3,
           "depth_in": null,
-          "detail": "0.1\" modeled last 24h",
+          "detail": "0.3\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.9,
+          "new_snow_in": 0.4,
           "depth_in": null,
-          "detail": "0.9\" next 24h",
+          "detail": "0.4\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.8,
+          "new_snow_in": 0.6,
           "depth_in": null,
-          "detail": "0.8\" next 24h",
+          "detail": "0.6\" next 24h",
           "ok": true
         }
       ]
@@ -475,61 +577,6 @@
       ]
     },
     {
-      "name": "Copper Mountain",
-      "region": "Colorado \u00b7 I-70",
-      "verdict": "NO",
-      "new_snow_in": 0.5,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.1,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.5\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 415:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 1.0,
-          "depth_in": 10.0,
-          "detail": "1.0\" new / 10\" base (SWE suggests ~3.6\")",
-          "ok": true
-        },
-        {
-          "source": "SNOTEL 485:CO:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 16.0,
-          "detail": "0.0\" new / 16\" base (SWE suggests ~2.4\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.2,
-          "depth_in": null,
-          "detail": "0.2\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 1.4,
-          "depth_in": null,
-          "detail": "1.4\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.8,
-          "depth_in": null,
-          "detail": "0.8\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
       "name": "Alta",
       "region": "Utah \u00b7 Wasatch Front",
       "verdict": "NO",
@@ -640,48 +687,95 @@
       ]
     },
     {
-      "name": "Vail",
-      "region": "Colorado \u00b7 I-70",
+      "name": "Park City Mountain",
+      "region": "Utah \u00b7 Wasatch Front",
       "verdict": "NO",
-      "new_snow_in": 0.0,
+      "new_snow_in": 0.5,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.2,
+      "forecast_in": 0.0,
       "drive": null,
       "better_departure": null,
       "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
+        "0.5\" new (< 6\") per SNOTEL measured"
       ],
       "readings": [
         {
-          "source": "SNOTEL 842:CO:SNTL",
+          "source": "SNOTEL 814:UT:SNTL",
           "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 10.0,
-          "detail": "0.0\" new / 10\" base (SWE suggests ~2.4\")",
+          "new_snow_in": 0.5,
+          "depth_in": 26.0,
+          "detail": "0.5\" new / 26\" base (SWE suggests ~1.2\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.3,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.3\" modeled last 24h",
+          "detail": "0.0\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.3,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.3\" next 24h",
+          "detail": "0.0\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.1,
+          "new_snow_in": 0.0,
           "depth_in": null,
-          "detail": "0.1\" next 24h",
+          "detail": "0.0\" next 24h",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Deer Valley",
+      "region": "Utah \u00b7 Wasatch Front",
+      "verdict": "NO",
+      "new_snow_in": 0.5,
+      "new_snow_basis": "SNOTEL measured",
+      "forecast_in": 0.0,
+      "drive": null,
+      "better_departure": null,
+      "reasons": [
+        "0.5\" new (< 6\") per SNOTEL measured"
+      ],
+      "readings": [
+        {
+          "source": "SNOTEL 814:UT:SNTL",
+          "kind": "observed",
+          "new_snow_in": 0.5,
+          "depth_in": 26.0,
+          "detail": "0.5\" new / 26\" base (SWE suggests ~1.2\")",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo model (past)",
+          "kind": "modeled",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" modeled last 24h",
+          "ok": true
+        },
+        {
+          "source": "Open-Meteo forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
+          "ok": true
+        },
+        {
+          "source": "NWS forecast",
+          "kind": "forecast",
+          "new_snow_in": 0.0,
+          "depth_in": null,
+          "detail": "0.0\" next 24h",
           "ok": true
         }
       ]
@@ -760,100 +854,6 @@
           "new_snow_in": 0.0,
           "depth_in": 22.0,
           "detail": "0.0\" new / 22\" base (SWE suggests ~3.6\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Park City Mountain",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "NO",
-      "new_snow_in": 0.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 814:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 26.0,
-          "detail": "0.0\" new / 26\" base (SWE suggests ~1.2\")",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo model (past)",
-          "kind": "modeled",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
-          "ok": true
-        },
-        {
-          "source": "Open-Meteo forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        },
-        {
-          "source": "NWS forecast",
-          "kind": "forecast",
-          "new_snow_in": 0.0,
-          "depth_in": null,
-          "detail": "0.0\" next 24h",
-          "ok": true
-        }
-      ]
-    },
-    {
-      "name": "Deer Valley",
-      "region": "Utah \u00b7 Wasatch Front",
-      "verdict": "NO",
-      "new_snow_in": 0.0,
-      "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.0,
-      "drive": null,
-      "better_departure": null,
-      "reasons": [
-        "0.0\" new (< 6\") per SNOTEL measured"
-      ],
-      "readings": [
-        {
-          "source": "SNOTEL 814:UT:SNTL",
-          "kind": "observed",
-          "new_snow_in": 0.0,
-          "depth_in": 26.0,
-          "detail": "0.0\" new / 26\" base (SWE suggests ~1.2\")",
           "ok": true
         },
         {

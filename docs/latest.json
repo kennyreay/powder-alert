@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T04:36-07:00",
+  "checked": "2026-12-09T06:04-07:00",
   "mode": "morning",
   "demo": false,
   "min_new_snow_in": 6,
@@ -10,7 +10,7 @@
       "verdict": "NO",
       "new_snow_in": 3.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.8,
+      "forecast_in": 0.7,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -22,31 +22,31 @@
           "kind": "observed",
           "new_snow_in": 3.0,
           "depth_in": 16.0,
-          "detail": "3.0\" new / 16\" base (SWE suggests ~3.6\")",
+          "detail": "3.0\" new / 16\" base (SWE suggests ~4.8\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.1\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.9,
+          "new_snow_in": 0.8,
           "depth_in": null,
-          "detail": "0.9\" next 24h",
+          "detail": "0.8\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.6,
+          "new_snow_in": 0.5,
           "depth_in": null,
-          "detail": "0.6\" next 24h",
+          "detail": "0.5\" next 24h",
           "ok": true
         }
       ]
@@ -57,7 +57,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.0,
+      "forecast_in": 1.1,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -69,31 +69,31 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 12.0,
-          "detail": "1.0\" new / 12\" base (SWE suggests ~1.2\")",
+          "detail": "1.0\" new / 12\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.1\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.4,
+          "new_snow_in": 1.8,
           "depth_in": null,
-          "detail": "1.4\" next 24h",
+          "detail": "1.8\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.6,
+          "new_snow_in": 0.5,
           "depth_in": null,
-          "detail": "0.6\" next 24h",
+          "detail": "0.5\" next 24h",
           "ok": true
         }
       ]
@@ -122,25 +122,25 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.1,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.1\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.6,
+          "new_snow_in": 1.8,
           "depth_in": null,
-          "detail": "1.6\" next 24h",
+          "detail": "1.8\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.6,
+          "new_snow_in": 0.5,
           "depth_in": null,
-          "detail": "0.6\" next 24h",
+          "detail": "0.5\" next 24h",
           "ok": true
         }
       ]
@@ -151,7 +151,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.4,
+      "forecast_in": 0.6,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -177,17 +177,17 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.5,
+          "new_snow_in": 1.0,
           "depth_in": null,
-          "detail": "0.5\" next 24h",
+          "detail": "1.0\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.3,
+          "new_snow_in": 0.2,
           "depth_in": null,
-          "detail": "0.3\" next 24h",
+          "detail": "0.2\" next 24h",
           "ok": true
         }
       ]
@@ -210,15 +210,15 @@
           "kind": "observed",
           "new_snow_in": 1.0,
           "depth_in": 18.0,
-          "detail": "1.0\" new / 18\" base (SWE suggests ~1.2\")",
+          "detail": "1.0\" new / 18\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.2,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.2\" modeled last 24h",
           "ok": true
         },
         {
@@ -245,7 +245,7 @@
       "verdict": "NO",
       "new_snow_in": 1.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 1.0,
+      "forecast_in": 0.7,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -271,9 +271,9 @@
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.6,
+          "new_snow_in": 1.0,
           "depth_in": null,
-          "detail": "1.6\" next 24h",
+          "detail": "1.0\" next 24h",
           "ok": true
         },
         {
@@ -543,7 +543,7 @@
       "verdict": "NO",
       "new_snow_in": 0.5,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.8,
+      "forecast_in": 0.9,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -553,9 +553,9 @@
         {
           "source": "SNOTEL 415:CO:SNTL",
           "kind": "observed",
-          "new_snow_in": 1.0,
-          "depth_in": 10.0,
-          "detail": "1.0\" new / 10\" base (SWE suggests ~2.4\")",
+          "new_snow_in": 1,
+          "depth_in": 10,
+          "detail": "1\" new / 10\" base (SWE suggests ~2.4\")",
           "ok": true
         },
         {
@@ -569,25 +569,25 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.2,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.2\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 1.4,
+          "new_snow_in": 1.7,
           "depth_in": null,
-          "detail": "1.4\" next 24h",
+          "detail": "1.7\" next 24h",
           "ok": true
         },
         {
           "source": "NWS forecast",
           "kind": "forecast",
-          "new_snow_in": 0.3,
+          "new_snow_in": 0.2,
           "depth_in": null,
-          "detail": "0.3\" next 24h",
+          "detail": "0.2\" next 24h",
           "ok": true
         }
       ]
@@ -598,7 +598,7 @@
       "verdict": "NO",
       "new_snow_in": 0.0,
       "new_snow_basis": "SNOTEL measured",
-      "forecast_in": 0.4,
+      "forecast_in": 1.1,
       "drive": null,
       "better_departure": null,
       "reasons": [
@@ -616,17 +616,17 @@
         {
           "source": "Open-Meteo model (past)",
           "kind": "modeled",
-          "new_snow_in": 0.0,
+          "new_snow_in": 0.3,
           "depth_in": null,
-          "detail": "0.0\" modeled last 24h",
+          "detail": "0.3\" modeled last 24h",
           "ok": true
         },
         {
           "source": "Open-Meteo forecast",
           "kind": "forecast",
-          "new_snow_in": 0.7,
+          "new_snow_in": 2.0,
           "depth_in": null,
-          "detail": "0.7\" next 24h",
+          "detail": "2.0\" next 24h",
           "ok": true
         },
         {
@@ -657,7 +657,7 @@
           "kind": "observed",
           "new_snow_in": 0.0,
           "depth_in": 22.0,
-          "detail": "0.0\" new / 22\" base (SWE suggests ~2.4\")",
+          "detail": "0.0\" new / 22\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {
@@ -712,7 +712,7 @@
           "kind": "observed",
           "new_snow_in": 0.0,
           "depth_in": 22.0,
-          "detail": "0.0\" new / 22\" base (SWE suggests ~2.4\")",
+          "detail": "0.0\" new / 22\" base (SWE suggests ~3.6\")",
           "ok": true
         },
         {

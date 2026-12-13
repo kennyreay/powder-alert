@@ -1,21 +1,5 @@
 {
-  "2026-12-03": {
-    "Winter Park": "GO_NOW"
-  },
-  "2026-12-05": {
-    "Snowbird": "GO_NOW",
-    "Alta": "GO_NOW",
-    "Brighton": "GO_NOW",
-    "Solitude": "GO_NOW",
-    "Park City Mountain": "GO_NOW",
-    "Deer Valley": "GO_NOW",
-    "Sundance": "GO_NOW",
-    "Snowbasin": "GO_NOW",
-    "Nordic Valley": "GO_NOW",
-    "Powder Mountain": "GO_NOW",
-    "Woodward Park City": "GO_NOW"
-  },
-  "2026-12-06": {
+  "2026-12-13": {
     "Snowbird": "POWDER",
     "Alta": "POWDER"
   }
